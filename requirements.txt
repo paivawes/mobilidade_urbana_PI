@@ -1,0 +1,21 @@
+# ============================================
+# Projeto Integrador IV: Mobilidade Inclusiva
+# Tecnologia e Colaboração para Mapeamento das Barreiras Urbanas para Cadeirantes
+# ============================================
+
+# Core Framework
+streamlit==1.29.0
+
+# Data Processing
+pandas==2.1.4
+numpy==1.26.2
+
+# Visualization
+plotly==5.18.0
+
+# Machine Learning (Dashboard 4)
+scikit-learn==1.3.2
+
+# Additional Dependencies
+python-dateutil==2.8.2
+pytz==2023.3.post1

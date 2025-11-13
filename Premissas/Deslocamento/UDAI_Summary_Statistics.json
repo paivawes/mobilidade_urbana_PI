@@ -1,0 +1,212 @@
+{
+  "calculation_metadata": {
+    "total_municipalities": 644,
+    "calculation_date": "2025-11-06 20:27:02",
+    "max_score": 10.0,
+    "min_score": 0.0
+  },
+  "data_summary": {
+    "total_municipalities": 644,
+    "municipalities_with_rail": "16",
+    "municipalities_with_train": "16",
+    "municipalities_with_metro": "1",
+    "metropolitan_municipalities": "81",
+    "coastal_municipalities": "17",
+    "total_stations": 200.0,
+    "stations_with_full_accessibility": 9.0,
+    "stations_with_partial_accessibility": 191.0
+  },
+  "score_statistics": {
+    "rail_score": {
+      "mean": 0.8144409937888198,
+      "median": 0.5,
+      "std": 1.0490132360710227,
+      "min": 0.5,
+      "max": 10.0,
+      "q25": 0.5,
+      "q75": 0.5
+    },
+    "bus_score": {
+      "mean": 3.681211180124224,
+      "median": 3.0,
+      "std": 1.8253624686507584,
+      "min": 2.5,
+      "max": 9.7,
+      "q25": 3.0,
+      "q75": 3.0
+    },
+    "special_transport_score": {
+      "mean": 2.7104037267080745,
+      "median": 2.0,
+      "std": 1.8458226112016873,
+      "min": 2.0,
+      "max": 9.5,
+      "q25": 2.0,
+      "q75": 2.0
+    },
+    "infrastructure_score": {
+      "mean": 2.040942028985507,
+      "median": 1.5,
+      "std": 1.4049945749893105,
+      "min": 1.5,
+      "max": 8.8,
+      "q25": 1.5,
+      "q75": 1.5
+    },
+    "udai_score": {
+      "mean": 2.4357878881987576,
+      "median": 1.6999999999999997,
+      "std": 1.9715566018861714,
+      "min": 1.53,
+      "max": 10.0,
+      "q25": 1.6999999999999997,
+      "q75": 1.6999999999999997
+    },
+    "category_distribution": {
+      "Very Low": 561,
+      "High": 64,
+      "Very High": 14,
+      "Medium": 5,
+      "Low": 0
+    }
+  },
+  "municipality_breakdown": {
+    "with_rail_transport": "16",
+    "without_rail_transport": "628",
+    "metropolitan": "81",
+    "non_metropolitan": "563",
+    "coastal": "17",
+    "inland": "627"
+  },
+  "category_distribution": {
+    "Very Low": 561,
+    "High": 64,
+    "Very High": 14,
+    "Medium": 5,
+    "Low": 0
+  },
+  "top_municipalities": {
+    "top_10_udai": [
+      {
+        "municipality": "Barueri",
+        "udai_score": 10.0
+      },
+      {
+        "municipality": "Carapicuíba",
+        "udai_score": 10.0
+      },
+      {
+        "municipality": "Franco da Rocha",
+        "udai_score": 10.0
+      },
+      {
+        "municipality": "Guarulhos",
+        "udai_score": 10.0
+      },
+      {
+        "municipality": "Itapevi",
+        "udai_score": 10.0
+      },
+      {
+        "municipality": "Itaquaquecetuba",
+        "udai_score": 10.0
+      },
+      {
+        "municipality": "Mogi das Cruzes",
+        "udai_score": 10.0
+      },
+      {
+        "municipality": "Osasco",
+        "udai_score": 10.0
+      },
+      {
+        "municipality": "São Paulo",
+        "udai_score": 10.0
+      },
+      {
+        "municipality": "Campo Limpo Paulista",
+        "udai_score": 9.9
+      }
+    ],
+    "bottom_10_udai": [
+      {
+        "municipality": "Bertioga",
+        "udai_score": 1.53
+      },
+      {
+        "municipality": "Cananéia",
+        "udai_score": 1.53
+      },
+      {
+        "municipality": "Caraguatatuba",
+        "udai_score": 1.53
+      },
+      {
+        "municipality": "Iguape",
+        "udai_score": 1.53
+      },
+      {
+        "municipality": "Ilha Comprida",
+        "udai_score": 1.53
+      },
+      {
+        "municipality": "Ilhabela",
+        "udai_score": 1.53
+      },
+      {
+        "municipality": "Itanhaém",
+        "udai_score": 1.53
+      },
+      {
+        "municipality": "Jacupiranga",
+        "udai_score": 1.53
+      },
+      {
+        "municipality": "Mongaguá",
+        "udai_score": 1.53
+      },
+      {
+        "municipality": "Pariquera-Açu",
+        "udai_score": 1.53
+      }
+    ]
+  },
+  "component_breakdown": {
+    "rail_score": {
+      "mean": 0.8144409937888198,
+      "median": 0.5,
+      "std": 1.0490132360710227,
+      "min": 0.5,
+      "max": 10.0,
+      "municipalities_above_7": "4",
+      "municipalities_below_3": "624"
+    },
+    "bus_score": {
+      "mean": 3.681211180124224,
+      "median": 3.0,
+      "std": 1.8253624686507584,
+      "min": 2.5,
+      "max": 9.7,
+      "municipalities_above_7": "81",
+      "municipalities_below_3": "14"
+    },
+    "special_transport_score": {
+      "mean": 2.7104037267080745,
+      "median": 2.0,
+      "std": 1.8458226112016873,
+      "min": 2.0,
+      "max": 9.5,
+      "municipalities_above_7": "81",
+      "municipalities_below_3": "563"
+    },
+    "infrastructure_score": {
+      "mean": 2.040942028985507,
+      "median": 1.5,
+      "std": 1.4049945749893105,
+      "min": 1.5,
+      "max": 8.8,
+      "municipalities_above_7": "14",
+      "municipalities_below_3": "561"
+    }
+  }
+}

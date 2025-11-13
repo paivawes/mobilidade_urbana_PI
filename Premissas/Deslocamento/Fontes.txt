@@ -1,0 +1,5 @@
+As fontes usadas para a coleta de dados foram os sites da CPTM (https://www.cptm.sp.gov.br/cptm) e Metro (https://www.metro.sp.gov.br/pt_BR/).
+A matematização usada para pontuar o índice de acessibilidade de cada estação levou em conta o seguinte raciocinio, quando a estação possui ao menos três itens adaptados como por exemplo, piso tactil, elevadores e banheiros adaptados ela recebe a nota maxima 1, quando a estação possui um ou dois itens adaptados o índice atribuido foi 0, indicando que ela é adaptada mas não totalmente, se a estação não possuir nenhum tipo de adaptação ela não aparece na relação mas felizmente todas as estações já possuem ao menos 1 tipo de adaptação.
+
+---
+A definição do índice para os municípios foi feita levando-se em considerações a existência do tipo de transporte que o município tem, como todas as estações possuem algum tipo de adaptação quando há o meio de transporte no município o índice é 1 e quando não há o índice é 0.

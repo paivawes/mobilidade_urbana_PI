@@ -1,0 +1,39 @@
+Accessibility Model Summary Statistics
+==================================================
+
+Total Municipalities: 645
+Mean Score: 22.62
+Median Score: 20.96
+Standard Deviation: 13.07
+Minimum Score: 0.0
+Maximum Score: 100.0
+25th Percentile: 14.57
+75th Percentile: 28.11
+Municipalities with Score > 75: 9
+Municipalities with Score < 25: 425
+
+Top 10 Municipalities by Accessibility Score:
+----------------------------------------
+ 1. São Paulo                      100.00
+ 2. Guarulhos                       88.66
+ 3. Campinas                        87.79
+ 4. São José dos Campos             84.92
+ 5. Ribeirão Preto                  84.84
+ 6. Sorocaba                        84.67
+ 7. São José do Rio Preto           82.28
+ 8. Santos                          81.74
+ 9. Bauru                           80.97
+10. Presidente Prudente             68.98
+
+Bottom 10 Municipalities by Accessibility Score:
+----------------------------------------
+ 1. Ribeirão Bonito                  0.00
+ 2. Areiópolis                       0.23
+ 3. Birigui                          1.03
+ 4. Queiroz                          1.69
+ 5. Alto Alegre                      2.21
+ 6. Tupã                             2.22
+ 7. Salesópolis                      2.28
+ 8. Engenheiro Coelho                2.41
+ 9. Itaquaquecetuba                  2.47
+10. Álvaro de Carvalho               2.89

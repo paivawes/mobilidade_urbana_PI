@@ -1,0 +1,29 @@
+IBGE (CENSO 2022):
+Censo 2022 retrata melhorias na infraestrutura urbana no intervalo de uma década — Agência Gov
+Quase 120 milhões moram em ruas sem acessibilidade, aponta IBGE
+ 
+GEOSAMPA:
+Informações sobre calçadas da cidade podem ser consultadas no Geosampa - Prefeitura de São Paulo - …
+Capital disponibiliza mapa on-line das calçadas requalificadas na cidade - Prefeitura de São Paulo …
+.: Sistema de Consulta do Mapa Digital da Cidade de São Paulo :.
+ 
+OPENSTREETMAP + OVERPASS
+OpenStreetMap
+overpass turbo
+Exemplo:
+[out:json][timeout:60];
+area["name"="Osasco"]["admin_level"="8"]->.a;
+(
+  node(area.a)["kerb"="lowered"];
+  way(area.a)["kerb"="lowered"];
+  relation(area.a)["kerb"="lowered"];
+  node(area.a)["barrier"="kerb"];
+  node(area.a)["ramp"="yes"];
+  way(area.a)["ramp"="yes"];
+);
+out center;
+ 
+Tags do OVERPASS:
+Pt:Map Features - OpenStreetMap Wiki
+Tag:barrier=kerb - OpenStreetMap Wiki
+kerb=lowered - OpenStreetMap Wiki
